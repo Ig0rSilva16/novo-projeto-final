@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcana Coffee - Persona 3</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Arcana Coffee</h1>
+            <p class="subtitle">Gekkoukan High's Special Menu</p>
+        </header>
+
+        <main>
+            <section class="menu">
+                <h2>Menu dos Personagens</h2>
+                
+                <div class="menu-items">
+                    <div class="menu-item" data-price="25.00">
+                        <div class="char-img">
+                            <img src="https://imgs.search.brave.com/ngALUuTzL7_3wVtbCWnqxhqXGmGWjCHLU34ahwJMGlA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcx/LnBpY21peC5jb20v/b3V0cHV0L3N0YW1w/L25vcm1hbC84LzUv/NC8zLzI2MTM0NThf/MWZjZDMucG5n" alt="Makoto Yuki">
+                        </div>
+                        <div class="food-img">
+                            <img src="https://imgs.search.brave.com/0egjh-P4ILGUIGJUOu8866kh-phnZpGdgFrdJQQkJuY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdWRh/Y2hpcmVjaXBlcy5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjUvMDcvc2hveXUt/cmFtZW4tbmV3LTMu/anBn" alt="Hagakure Ramen">
+                        </div>
+                        <h3>Hagakure Special</h3>
+                        <p>Ramen Extra Grande do Hagakure - Favorito do Makoto</p>
+                        <p>R$ 25,00</p>
+                        <button onclick="addToOrder('Hagakure Special', 25.00)">Adicionar</button>
+                    </div>
+
+                    <div class="menu-item" data-price="20.00">
+                        <div class="char-img">
+                            <img src="https://imgs.search.brave.com/flKPpV-A8F41jo0F5Lmd5HEt6J1GNWdKgOguDrEGScE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWdh/dGVud2lraS5jb20v/aW1hZ2VzL3RodW1i/L2MvY2UvUDVYX1l1/a2FyaV9UYWtlYmFf/QXJ0d29yay5wbmcv/MzAwcHgtUDVYX1l1/a2FyaV9UYWtlYmFf/QXJ0d29yay5wbmc" alt="Yukari Takeba">
+                        </div>
+                        <div class="food-img">
+                            <img src="https://imgs.search.brave.com/pEE7UECENzbDM9tp1GCZuPsTo5OCYqvMCZG3wEnRUSs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2l0ZWRpLmNvbS5i/ci9fbmV4dC9pbWFn/ZT91cmw9aHR0cHM6/Ly90ZWRpLXByb2R1/Y3Rpb24uczMuYW1h/em9uYXdzLmNvbS9j/b29raW5nX3JlY2lw/ZXMvZm9vZF9kZXNj/cmlwdGlvbi8zNDA5/MTgzMjU4ZmM4M2My/MDRkNTNjMGViMGNj/NDYzNGRiN2Q0ZDJi/LnBuZyZ3PTEwODAm/cT03MA" alt="Parfait">
+                        </div>
+                        <h3>Sweet Heart Parfait</h3>
+                        <p>Parfait de Morango do Chagall Café - Escolha da Yukari</p>
+                        <p>R$ 20,00</p>
+                        <button onclick="addToOrder('Sweet Heart Parfait', 20.00)">Adicionar</button>
+                    </div>
+
+                    <div class="menu-item" data-price="22.00">
+                        <div class="char-img">
+                            <img src="https://imgs.search.brave.com/bMUbBRgGRogYMmBsuyQkko5UCxZ8bvhhmzTAmCT55uU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMucnBnc2l0ZS5u/ZXQvaW1hZ2UvZGE0/OWM5YTEvMTMwNzM2/L2FydGljbGUvUGVy/c29uYS0zLVJlbG9h/ZF9KdW5wZWktQmF0/dGxlLnBuZw" alt="Junpei Iori">
+                        </div>
+                        <div class="food-img">
+                            <img src="https://imgs.search.brave.com/Pj0paWjMV0quPlVMnN6dv--H2lF0F0cSJTlMaTU5Onk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMzIv/OTg1Lzk5Mi9zbWFs/bC90YWtveWFraS1p/cy1hLWphcGFuZXNl/LWZvb2QtbWFkZS1m/cm9tLXdoZWF0LWZs/b3VyLWRvdWdoLW9j/dG9wdXMtbWVhdC1v/ci1vdGhlci1maWxs/aW5ncy1zZXJ2ZWQt/d2l0aC1zYXVjZS1t/YXlvbm5haXNlLWFu/ZC10b3BwaW5nLWlu/LXRoZS1mb3JtLW9m/LWthdHN1b2J1c2hp/LW9yLXdvb2QtZmlz/aC1zaGF2aW5ncy1w/aG90by5qcGc" alt="Takoyaki">
+                        </div>
+                        <h3>Octopia Takoyaki</h3>
+                        <p>Takoyaki especial do Octopia - O favorito do Junpei</p>
+                        <p>R$ 22,00</p>
+                        <button onclick="addToOrder('Octopia Takoyaki', 22.00)">Adicionar</button>
+                    </div>
+
+                    <div class="menu-item" data-price="28.00">
+                        <div class="char-img">
+                            <img src="https://imgs.search.brave.com/4o-jGpy-VW0qFIXIDECEBNzPygzZGiv6yGzHrCjQ14U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWdh/dGVud2lraS5jb20v/aW1hZ2VzL3RodW1i/LzcvN2QvUDNSX01p/dHN1cnVfS2lyaWpv/X0FydHdvcmsucG5n/LzMwMHB4LVAzUl9N/aXRzdXJ1X0tpcmlq/b19BcnR3b3JrLnBu/Zw" alt="Mitsuru Kirijo">
+                        </div>
+                        <div class="food-img">
+                            <img src="https://imgs.search.brave.com/a_ly66zZ7nz83il8QzzmdA379CpLpAN_CZjz85Zdk7o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE3/MzE2OTY2NDQxMzkt/ODBjNDY2YzZhYWM5/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZpeGxp/Yj1yYi00LjEuMCZp/eGlkPU0zd3hNakEz/ZkRCOE1IeHpaV0Z5/WTJoOE1qQjhmR055/YjJsemMyRnVkSE1s/TWpCbEpUSXdZMkZt/SlVNekpVRTVmR1Z1/ZkRCOGZEQjhmSHd3" alt="Café Premium">
+                        </div>
+                        <h3>Chagall Café Royal</h3>
+                        <p>Café Premium com Croissant - Elegância da Mitsuru</p>
+                        <p>R$ 28,00</p>
+                        <button onclick="addToOrder('Chagall Café Royal', 28.00)">Adicionar</button>
+                    </div>
+
+                    <div class="menu-item" data-price="23.00">
+                        <div class="char-img">
+                            <img src="https://imgs.search.brave.com/xm6g5kwGKq5zX2jwc1PIvR79O_ZOr4vN1egcv5PmuEU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wM3Jl/LmpwL2VuL3Jlc291/cmNlcy9pbWcvdG9w/L2NoYXJhY3Rlcl9t/b2RhbC9pbWdfY2hh/cmFjdGVyNF9iYXR0/bGVfMmEwMjFkNzQ1/ZDJhOGRkNTVmYWRi/OTUxYjE4NTFlOGQu/d2VicA" alt="Akihiko Sanada">
+                        </div>
+                        <div class="food-img">
+                            <img src="https://imgs.search.brave.com/KuTwrSVC7OO5bIYFZQnbf5Qz_ig8jYa6v2BZvxstYBM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zaW5j/ZXJlbHktY2Fzc2lk/eS5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjIvMTIvSU1H/XzUwNTUtMi0xLTEw/MjR4MTAyNC5qcGc" alt="Beef Bowl">
+                        </div>
+                        <h3>Wild Duck Burger Special</h3>
+                        <p>Beef Bowl Proteico - Energia do Akihiko</p>
+                        <p>R$ 23,00</p>
+                        <button onclick="addToOrder('Wild Duck Burger Special', 23.00)">Adicionar</button>
+                    </div>
+                    
+                    <div class="menu-item" data-price="18.00">
+                        <div class="char-img">
+                            <img src="https://imgs.search.brave.com/boy4qI8IUIcXktuG5p5YnetleWxY-N3QjRqyYDDpCHI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWdh/dGVud2lraS5jb20v/aW1hZ2VzL3RodW1i/L2MvY2MvUDNSX0Z1/dWthX1lhbWFnaXNo/aV9BcnR3b3JrLnBu/Zy8zMDBweC1QM1Jf/RnV1a2FfWWFtYWdp/c2hpX0FydHdvcmsu/cG5n" alt="Fuuka Yamagishi">
+                        </div>
+                        <div class="food-img">
+                            <img src="https://imgs.search.brave.com/UJDW2WlmDJkTBPHzqyiKU49Kd09rXInfkl3xrD3tPBY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9iYWRj/YXRiYWRibG9nLndv/cmRwcmVzcy5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMTYv/MDIvNDkwOTA1LXBl/cnNvbmE0YV8yMy5q/cGc_dz02NzY" alt="Mystery Food">
+                        </div>
+                        <h3>Mystery Food X</h3>
+                        <p>Experimento Culinário da Fuuka (coma por sua conta e risco)</p>
+                        <p>R$ 18,00</p>
+                        <button onclick="addToOrder('Mystery Food X', 18.00)">Adicionar</button>
+                    </div>
+                </div>
+
+                <div class="order-summary">
+                    <h3>Seu Pedido</h3>
+                    <div id="order-items">
+                    </div>
+                    <div class="total">
+                        <p>Total: R$ <span id="total-amount">0.00</span></p>
+                    </div>
+                    <button id="clear-order" onclick="clearOrder()">Limpar Pedido</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>"Time never waits... It delivers all equally to the same end..."</p>
+            <p class="dark-hour">Dark Hour Special: 50% de desconto após a meia-noite!</p>
+        </footer>
+    </div>
+
+    <script src="final.js"></script>
+</body>
+</html>

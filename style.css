@@ -1,0 +1,262 @@
+:root {
+    --p3-blue: #1e90ff;
+    --p3-dark-blue: #0a1a3f;
+    --p3-gold: #ffd700;
+    --p3-white: #ffffff;
+    --p3-black: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: url("https://imgs.search.brave.com/tlZmcGfKpgC33UBr9MPdy6L-uN8b15pwxyYd63l0e-8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzg0L2Vi/L2VhLzg0ZWJlYTFi/OGY4OWI0NjU4MmE1/NmUzYWJkMGE3Y2E4/LmpwZw") no-repeat center center fixed;
+    background-size: cover;
+    background-color: var(--p3-dark-blue);
+    color: var(--p3-white);
+    line-height: 1.6;
+    min-height: 100vh;
+    position: relative;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 0;
+    background: linear-gradient(rgba(1, 128, 255, 0.9), rgba(0, 78, 156, 0.9)),
+                url('https://example.com/p3-background.jpg');
+    background-size: cover;
+    border-bottom: 2px solid var(--p3-gold);
+}
+
+h1 {
+    color: var(--p3-gold);
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.subtitle {
+    color: var(--p3-white);
+    font-size: 1.2em;
+}
+
+.menu {
+    padding: 40px 0;
+}
+
+h2 {
+    text-align: center;
+    color: var(--p3-gold);
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.menu-item {
+    background-color: rgba(0, 86, 179, 0.2);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--p3-gold);
+    transition: transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.menu-item {
+    min-height: 300px;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.char-img, .food-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.char-img {
+    z-index: 2;
+}
+
+.food-img {
+    z-index: 1;
+    margin: -20px;
+    width: calc(100% + 40px);
+    height: calc(100% + 40px);
+}
+
+.char-img img {
+    width: 70%;
+    height: auto;
+    position: absolute;
+    bottom: 0;
+    right: -10%;
+    object-fit: contain;
+}
+
+/* Ajuste para a imagem da Yukari */
+.menu-item:nth-child(2) .char-img img {
+    width: 70%;
+    bottom: -90%;
+    right: -10%;  /* Mesmo valor do Makoto para alinhar */
+}
+
+/* Ajuste para a imagem do Junpei */
+.menu-item:nth-child(3) .char-img img {
+    width: 120%;  /* Aumentado o tamanho apenas do Junpei */
+   bottom: -40%;
+    right: -20%;  /* Ajuste para centralizar melhor */ 
+
+}
+.menu-item:nth-child(4) .char-img img {
+    /* Mitsuru: diminuir e descer um pouco */
+    width: 55%;
+    bottom: -80%;
+    right: -10%;
+}
+
+.menu-item:nth-child(5) .char-img img {
+    /* Akihiko: aumentar e descer para mostrar o rosto */
+    width: 120%;
+    bottom: -30%;
+    right: -30%;
+}
+
+.menu-item:nth-child(6) .char-img img {
+    /* Fuuka: diminuir e descer */
+    width: 60%;
+    bottom: -100%;
+    right: -10%;
+}
+
+.food-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-item h3, .menu-item p, .menu-item button {
+    position: relative;
+    z-index: 3;
+}
+
+.menu-item:hover .char-img,
+.menu-item:hover .food-img {
+    opacity: 0.8;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.menu-item h3 {
+    color: var(--p3-gold);
+    margin-bottom: 10px;
+}
+
+.menu-item p {
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: var(--p3-blue);
+    color: var(--p3-white);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--p3-gold);
+    color: var(--p3-black);
+}
+
+.order-summary {
+    background-color: rgba(0, 86, 179, 0.3);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.order-summary h3 {
+    color: var(--p3-gold);
+    margin-bottom: 15px;
+}
+
+#order-items {
+    margin-bottom: 20px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.total {
+    font-size: 1.2em;
+    margin: 20px 0;
+    color: var(--p3-gold);
+}
+
+#clear-order {
+    width: 100%;
+    margin-top: 10px;
+    background-color: #ff4444;
+}
+
+#clear-order:hover {
+    background-color: #cc0000;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid var(--p3-gold);
+}
+
+.dark-hour {
+    color: var(--p3-gold);
+    margin-top: 10px;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .menu-items {
+        grid-template-columns: 1fr;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+}
